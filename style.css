@@ -1,0 +1,131 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Georgia', serif;
+  background: url("background.AVIF") no-repeat center center fixed;
+  background-size: cover;
+  color: #f2f2f2;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0, 0, 0, 0.7);
+}
+
+header .logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #c18f4f;
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+
+header nav a:hover { color: #c18f4f; }
+
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero .overlay {
+  background: rgba(20, 20, 20, 0.65);
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.hero h2 { font-size: 36px; margin-bottom: 15px; color: #c18f4f; }
+.hero p { margin-bottom: 20px; font-size: 18px; }
+
+.button {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #8e5a2c;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.button:hover { background: #a6793d; }
+
+.about, .gallery, .contact-section, .ticket-section {
+  text-align: center;
+  padding: 50px 20px;
+  background: rgba(0, 0, 0, 0.7);
+  margin: 20px;
+  border-radius: 12px;
+}
+
+.about h2, .gallery h2, .contact-section h2, .ticket-section h2 {
+  color: #c18f4f;
+  margin-bottom: 15px;
+}
+
+.decorative-border {
+  border-top: 4px solid #c18f4f;
+  width: 120px;
+  margin: 20px auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+input, textarea, button {
+  width: 50%;        /* makes them smaller (half of screen) */
+  max-width: 400px;  /* stops them from becoming too big */
+  margin: 0 auto;    /* centers them */
+  display: block;    /* ensures proper centering */
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+button {
+  background: #8e5a2c;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #a6793d; }
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover { transform: scale(1.05); }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  font-size: 14px;
+}
